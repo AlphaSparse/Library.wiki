@@ -1,5 +1,7 @@
 [Home](https://github.com/ALSparse/ALSparse/wiki)
 
+[Customize:Kernels](https://github.com/ALSparse/ALSparse/wiki/Customize:Kernels)
+
 2. why pi is irrational
 
 3. why pi is important
