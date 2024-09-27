@@ -1,3 +1,3 @@
-Welcome to the AplphaSparse wiki!
+Welcome to the AlphaSparseLib wiki!
 
 The project is initiated by ncic-hpc
