@@ -16,7 +16,8 @@ We show the way to customize your formats in this page.
       int   *d_col_indx;
 
     } spmat_csr_s_t;
-CSR格式的三元组values,rows_ptr,col_indx为指向主机端内存数据的指针，而有'd_'前缀的则指向设备端内存数据的指针。
+CSR格式的三元组values,rows_ptr,col_indx为指向主机端内存数据的指针，而有**d_**前缀的则指向设备端内存数据的指针。
 # Format opeartions
+
 ## Definitions
 ## Implementation
