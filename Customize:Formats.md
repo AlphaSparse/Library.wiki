@@ -16,14 +16,14 @@ We show the way to customize your formats in this page.
       int   *d_col_indx;
 
     } spmat_csr_s_t;
-CSR格式的三元组values,rows_ptr,col_indx为指向主机端内存数据的指针，而有**d_**前缀的则指向设备端内存数据的指针。
+CSR格式的三元组values,rows_ptr,col_indx为指向主机端内存数据的指针，而有**d**_前缀的则指向设备端内存数据的指针。
 # Format opeartions
 在计算过程中，通常需要对矩阵实施创建、转置、格式转变等，这些操作定义在目录[format](https://github.com/ALSparse/ALSparse/tree/master/include/alphasparse/format)下对应格式名的头文件中，如csr.h头文件中，对CSR格式矩阵的转置操作：
 
     alphasparse_status_t transpose_s_csr(const spmat_csr_s_t *s, spmat_csr_s_t **d);
 可以根据需求增加新的操作定义。
 ## Implementation
-矩阵操作的实现在[src/format](https://github.com/ALSparse/ALSparse/tree/master/src/core/format)，这里需要注意实现文件的命名规则，如
+矩阵操作的实现在目录[src/format](https://github.com/ALSparse/ALSparse/tree/master/src/core/format)，这里需要注意实现文件的命名规则，如
 
     [alphasparse_x_create_csr.c](https://github.com/ALSparse/ALSparse/blob/master/src/core/format/alphasparse_x_create_csr.c)
 
