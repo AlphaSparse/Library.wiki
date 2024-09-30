@@ -25,6 +25,6 @@ New operations can be extended。
 ## Implementation
 The operations are inplemented in files of directory[src/format](https://github.com/ALSparse/ALSparse/tree/master/src/core/format). Note the naming types of files，like
 
-    [alphasparse_x_create_csr.c](https://github.com/ALSparse/ALSparse/blob/master/src/core/format/alphasparse_x_create_csr.c)
+[alphasparse_x_create_csr.c](https://github.com/ALSparse/ALSparse/blob/master/src/core/format/alphasparse_x_create_csr.c)
 
 In order to reduce the redundancy of the code, the unified code processing is adopted for different data types. The '_x_' in this file name will be generated according to the compilation options in the compilation process, and the function implementation of four data types s,d,c, and z will be generated  respectively for the datatype of float,double,float complex and double complex. The function name of **ONAME** will be replaced as the same of the file name, such as the function of creating the CSR matrix with the float datatype 'ONAME->alphasparse_s_create_csr'.
