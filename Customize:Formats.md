@@ -18,6 +18,8 @@ We show the way to customize your formats in this page.
     } spmat_csr_s_t;
 CSR格式的三元组values,rows_ptr,col_indx为指向主机端内存数据的指针，而有**d_**前缀的则指向设备端内存数据的指针。
 # Format opeartions
+在计算过程中，通常需要对矩阵实施转置、格式转变等，这些操作定义在目录include/alphasparse/format下对应格式名的头文件中，如csr.h头文件中，对CSR格式矩阵的转置操作：
 
-## Definitions
+    alphasparse_status_t transpose_s_csr(const spmat_csr_s_t *s, spmat_csr_s_t **d);
+
 ## Implementation
