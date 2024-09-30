@@ -16,7 +16,7 @@ To simplify the complexity of the kernel interface, we combined matrix structure
       int   *d_col_indx;
 
     } spmat_csr_s_t;
-CSR format arrays: values,rows_ptr,col_indx are pointers for **HOST** memory, and arrays with **d**_prefix are pointers for **DEVICE** memroy.
+CSR format arrays: values,rows_ptr,col_indx are pointers for **HOST** memory, and arrays with **d**_ prefix are pointers for **DEVICE** memroy.
 # Format opeartions
 In the calculation process, it is usually necessary to perform matrix creation, transposition, format transformation, and so on.These operations are defined in corresponding headers in the directory[format](https://github.com/ALSparse/ALSparse/tree/master/include/alphasparse/format), like the transposing in csr.h for CSR format：
 
@@ -27,4 +27,4 @@ The operations are inplemented in files of directory[src/format](https://github.
 
     [alphasparse_x_create_csr.c](https://github.com/ALSparse/ALSparse/blob/master/src/core/format/alphasparse_x_create_csr.c)
 
-In order to reduce the redundancy of the code, the unified code processing is adopted for different data types. The _x_ in this file name will be generated according to the compilation options in the compilation process, and the function implementation of four data types s,d,c, and z will be generated  respectively for the datatype of float,double,float complex and double complex. The function name of **ONAME** will be replaced as the same of the file name, such as the funtion of creating the CSR matrix with the float datatype 'ONAME->alphasparse_s_create_csr'.
+In order to reduce the redundancy of the code, the unified code processing is adopted for different data types. The _x_ in this file name will be generated according to the compilation options in the compilation process, and the function implementation of four data types s,d,c, and z will be generated  respectively for the datatype of float,double,float complex and double complex. The function name of **ONAME** will be replaced as the same of the file name, such as the function of creating the CSR matrix with the float datatype 'ONAME->alphasparse_s_create_csr'.
