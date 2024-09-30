@@ -27,4 +27,4 @@ CSR格式的三元组values,rows_ptr,col_indx为指向主机端内存数据的�
 
     [alphasparse_x_create_csr.c](https://github.com/ALSparse/ALSparse/blob/master/src/core/format/alphasparse_x_create_csr.c)
 
-为减少代码的冗余，对不同的数据类型采取了统一化代码处理，此文件名中**\_x\_**在编译过程中会根据编译选项，生成s,d,c,z四种数据类型的函数实现，分别对应float,double,float complex,double complex，该操作的函数名**ONAME**也会替换为与文件名相同的函数名，如单精度数据类型的CSR格式矩阵创建'ONAME->alphasparse_s_create_csr'。
+为减少代码的冗余，对不同的数据类型采取了统一化代码处理，此文件名中_x_在编译过程中会根据编译选项，生成s,d,c,z四种数据类型的函数实现，分别对应float,double,float complex,double complex，该操作的函数名**ONAME**也会替换为与文件名相同的函数名，如单精度数据类型的CSR格式矩阵创建'ONAME->alphasparse_s_create_csr'。
