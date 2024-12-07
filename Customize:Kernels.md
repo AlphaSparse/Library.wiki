@@ -8,7 +8,7 @@ Use the #define to specify the datatype of the same format:
 
 e.g. #define sp2m_csr sp2m_s_csr //for float datatype and csr format
 
-2. Add the declaration of kernels to headers of kernel_format_datatype.h in path "include/openspblas/kernel
+2. Add the declaration of kernels to headers of kernel_format_datatype.h in path "include/alphasparse/kernel
 
 e.g. alphasparseStatus_t sp2m_s_csr(const spmat_csr_s_t *A, const spmat_csr_s_t *B, spmat_csr_s_t **C);
 
