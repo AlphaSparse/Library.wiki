@@ -13,4 +13,5 @@ AlphaSparseLib supports several backends, e.g. the CUDA backend in the path of R
 The contents in the directory may include formats, kernels, some examples, etc. And of course the cmake/makefiles in each sub-dicretory.
 
 The formats directory is used for the format opertaion, mainly for the memory allocation of the format creation on the backends. We supposed that the memory management of the new backend is different from the supported ones.
+
 The kernels dicretory contains the source files of sparse operations implemented with the correspoding programming language.
